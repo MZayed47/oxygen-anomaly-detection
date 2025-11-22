@@ -1,0 +1,18 @@
+{
+  "total_records": 18148,
+  "total_anomalies": 44,
+  "anomaly_percentage": 0.242450958783337,
+  "by_type": {
+    "point": 153,
+    "collective": 84,
+    "contextual": 68,
+    "sensor_fault": 1725
+  },
+  "by_severity": {
+    "low": 17913,
+    "medium": 174,
+    "high": 2
+  },
+  "avg_anomaly_score": 0.07578730013109536,
+  "max_anomaly_score": 0.6932353129739509
+}
